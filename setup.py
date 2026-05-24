@@ -3,7 +3,7 @@ from setuptools import setup, find_packages
 setup(
     name="moa-agentic",
     version="0.1.0",
-    description="Mixture of Agents pattern — dispatch, synthesize, decide",
+    description="Generic Mixture of Agents orchestrator — bring your own agents, dispatch, synthesize, decide",
     long_description=open("README.md", encoding="utf-8").read(),
     long_description_content_type="text/markdown",
     author="Massimo Londi",
